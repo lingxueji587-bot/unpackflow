@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unpackflow"
+version = "0.1.0"
+description = "Loader-chain exploration with provenance - SilverFox (ValleyRAT) first"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+keywords = ["malware", "unpacking", "loader-chain", "silverfox", "valleyrat", "dfir"]
+
+[project.optional-dependencies]
+verify = ["cryptography>=41"]
+
+[project.scripts]
+unpackflow = "unpackflow.cli:main"
+
+[tool.setuptools]
+packages = ["unpackflow"]
